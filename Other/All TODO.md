@@ -2,7 +2,15 @@
 TASK 
 WHERE !completed AND !contains(meta(section).subpath, "Current Routine")
 ```
-- [ ] Bills Finances ⏫ 🔁 every week on Monday 🛫 2026-10-19 📅 2026-10-26
+- [ ] Bills Finances ⏫ 🔁 every week on Monday 🛫 2026-12-14 📅 2026-12-21
+- [x] Bills Finances ⏫ 🔁 every week on Monday 🛫 2026-12-07 📅 2026-12-14 ✅ 2026-12-15
+- [x] Bills Finances ⏫ 🔁 every week on Monday 🛫 2026-11-30 📅 2026-12-07 ✅ 2026-12-15
+- [x] Bills Finances ⏫ 🔁 every week on Monday 🛫 2026-11-23 📅 2026-11-30 ✅ 2026-12-15
+- [x] Bills Finances ⏫ 🔁 every week on Monday 🛫 2026-11-16 📅 2026-11-23 ✅ 2026-12-15
+- [x] Bills Finances ⏫ 🔁 every week on Monday 🛫 2026-11-09 📅 2026-11-16 ✅ 2026-12-15
+- [x] Bills Finances ⏫ 🔁 every week on Monday 🛫 2026-11-02 📅 2026-11-09 ✅ 2026-12-15
+- [x] Bills Finances ⏫ 🔁 every week on Monday 🛫 2026-10-26 📅 2026-11-02 ✅ 2026-12-15
+- [x] Bills Finances ⏫ 🔁 every week on Monday 🛫 2026-10-19 📅 2026-10-26 ✅ 2026-12-15
 - [x] Bills Finances ⏫ 🔁 every week on Monday 🛫 2026-10-12 📅 2026-10-19 ✅ 2026-10-21
 - [x] Bills Finances ⏫ 🔁 every week on Monday 🛫 2026-10-05 📅 2026-10-12 ✅ 2026-10-21
 - [x] Bills Finances ⏫ 🔁 every week on Monday 🛫 2026-09-28 📅 2026-10-05 ✅ 2026-10-21
