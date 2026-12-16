@@ -25,22 +25,6 @@
             }
           },
           {
-            "id": "42bd0b3c9c4aafbd",
-            "type": "leaf",
-            "pinned": true,
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "daily-notes/10.21.2026.md",
-                "mode": "source",
-                "source": false
-              },
-              "pinned": true,
-              "icon": "lucide-file",
-              "title": "10.21.2026"
-            }
-          },
-          {
             "id": "f8a5a4cffc0be1fe",
             "type": "leaf",
             "pinned": true,
@@ -57,7 +41,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       },
       {
         "id": "eaf18c739fdaf9ac",
@@ -281,9 +265,9 @@
   },
   "active": "f8a5a4cffc0be1fe",
   "lastOpenFiles": [
-    "Start.md",
-    "daily-notes/12.15.2026.md",
     "daily-notes/10.21.2026.md",
+    "daily-notes/12.15.2026.md",
+    "Start.md",
     "file:/home/keith/for-da-ai/rusty-remote-observatory/README.md",
     "TODO - Still.md",
     "Personal/Houses.md",
