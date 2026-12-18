@@ -83,15 +83,17 @@
           {
             "id": "e77e12c9b9de6523",
             "type": "leaf",
+            "pinned": true,
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Start.md",
+                "file": "daily-notes/12.18.2026.md",
                 "mode": "source",
                 "source": false
               },
+              "pinned": true,
               "icon": "lucide-file",
-              "title": "Start"
+              "title": "12.18.2026"
             }
           }
         ],
@@ -263,10 +265,11 @@
       "always-color-text:Always Color Text": false
     }
   },
-  "active": "f8a5a4cffc0be1fe",
+  "active": "e77e12c9b9de6523",
   "lastOpenFiles": [
-    "Start.md",
     "daily-notes/12.15.2026.md",
+    "daily-notes/12.18.2026.md",
+    "Start.md",
     "daily-notes/10.21.2026.md",
     "file:/home/keith/for-da-ai/rusty-remote-observatory/README.md",
     "TODO - Still.md",
@@ -300,7 +303,6 @@
     "daily-notes/04.17.2026.md",
     "daily-notes/04.14.2026.md",
     "daily-notes/04.13.2026.md",
-    "daily-notes/03.24.2026.md",
     "Personal",
     "Extras/Attachments/Pasted image 20260325210121.png",
     "AI/Rusty",
