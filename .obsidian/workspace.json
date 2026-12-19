@@ -65,22 +65,6 @@
             }
           },
           {
-            "id": "988dadad81e80e67",
-            "type": "leaf",
-            "pinned": true,
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "TODO - Still.md",
-                "mode": "source",
-                "source": false
-              },
-              "pinned": true,
-              "icon": "lucide-file",
-              "title": "TODO - Still"
-            }
-          },
-          {
             "id": "e77e12c9b9de6523",
             "type": "leaf",
             "pinned": true,
@@ -97,7 +81,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -267,14 +251,14 @@
   },
   "active": "f8a5a4cffc0be1fe",
   "lastOpenFiles": [
-    "daily-notes/12.18.2026.md",
-    "daily-notes/12.15.2026.md",
     "Start.md",
+    "daily-notes/12.18.2026.md",
+    "Business Ventures/Govt Contracting.md",
+    "TODO - Still.md",
+    "daily-notes/12.15.2026.md",
     "daily-notes/10.21.2026.md",
     "file:/home/keith/for-da-ai/rusty-remote-observatory/README.md",
-    "TODO - Still.md",
     "Personal/Houses.md",
-    "Business Ventures/Govt Contracting.md",
     "Personal/Mv.md",
     "Business Ventures/Vending Machines.md",
     "Personal/House Updates.md",
