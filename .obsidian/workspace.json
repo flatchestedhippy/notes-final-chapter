@@ -79,9 +79,25 @@
               "icon": "lucide-file",
               "title": "12.18.2026"
             }
+          },
+          {
+            "id": "1def7cbd2b49d073",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "daily-notes/12.21.2026.md",
+                "mode": "source",
+                "source": false
+              },
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "12.21.2026"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -249,9 +265,10 @@
       "always-color-text:Always Color Text": false
     }
   },
-  "active": "f8a5a4cffc0be1fe",
+  "active": "1def7cbd2b49d073",
   "lastOpenFiles": [
     "daily-notes/12.18.2026.md",
+    "daily-notes/12.21.2026.md",
     "daily-notes/12.15.2026.md",
     "Start.md",
     "Business Ventures/Govt Contracting.md",
@@ -286,7 +303,6 @@
     "daily-notes/04.23.2026.md",
     "daily-notes/04.17.2026.md",
     "daily-notes/04.14.2026.md",
-    "daily-notes/04.13.2026.md",
     "Personal",
     "Extras/Attachments/Pasted image 20260325210121.png",
     "AI/Rusty",
