@@ -30,7 +30,7 @@ dv.taskList(prune(roots), false);
 - [ ] Tools
 	- [ ] ticket_preview
 		- creates the proper qa environment. Every feature should be viewable in a sandbox until its merged via merged_ticket
-	- [ ] merge_ticket ()
+	- [ ] ticket_merge ()
 		- all dev team runs are in own git so not to pollute main. Only after qa review the code gets promoted to main
 	- [ ] sandbox_cleanup
 		- cleans up / removes sandboxes that are no longer needed (features declined or moved into main, etc.)
@@ -38,6 +38,9 @@ dv.taskList(prune(roots), false);
 		- Can only be performed by rusty
 		- Monitors via another model (memolio?)
 		- Auto rollback if not responsive
+	- [ ] ticket_reset
+		- Copies the ticket to a new ticket (summary, deliverables, etc.). It does not include any post run time, etc.
+		- Archives the existing ticket with a reference to the new ticket and a comment. 
 - [ ] Core
 	- [ ] Shinny new vm for Rusty
 	- [ ] Monitoring to include space available for operations
