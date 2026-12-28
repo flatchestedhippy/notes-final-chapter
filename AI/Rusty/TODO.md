@@ -25,6 +25,12 @@ dv.taskList(prune(roots), false);
 ```
 
 ---
+
+12/28/2026
+- [ ] Core
+	- [ ] Shinny new vm for Rusty
+	- [ ] Monitoring to include space available for operations
+
 12/27/2026
 - is max always hit and an answer demanded? Compare! 
 
