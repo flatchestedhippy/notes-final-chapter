@@ -27,6 +27,12 @@ dv.taskList(prune(roots), false);
 ---
 
 12/28/2026
+- [ ] Tools
+	- [ ] merge_ticket (all dev team runs are in own git so not to pollute main. Only after qa review the code gets promoted to main)
+	- [ ] rusty_update
+		- [ ] Can only be performed by rusty
+		- [ ] Monitors via another model (memolio?)
+		- [ ] Auto rollback if not responsive
 - [ ] Core
 	- [ ] Shinny new vm for Rusty
 	- [ ] Monitoring to include space available for operations
