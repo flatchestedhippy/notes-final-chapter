@@ -1,5 +1,30 @@
 
 
+NOT DONE
+
+
+```dataviewjs
+function prune(items) {
+    return Array.from(items).flatMap(t => {
+        const children = prune(t.children ?? []);
+
+        if (t.task && t.completed)
+            return children;
+
+        if (!t.task && !children.length)
+            return [];
+
+        return [{ ...t, children }];
+    });
+}
+
+const roots = dv.current().file.lists
+    .where(t => t.parent == null);
+
+dv.taskList(prune(roots), false);
+```
+
+---
 12/27/2026
 - is max always hit and an answer demanded? Compare! 
 
@@ -39,8 +64,8 @@ TODO Rusty Next
 	- [ ] voice: 'hold on' (auto ignore until say ok, lets continue)
 		- avoids when getting interupted
 - [ ] Core
-	- [ ] Development team
-		- [ ] integrate opencode, if decision just send through rusty existing pipelie
+	- [x] Development team
+		- [x] integrate opencode, if decision just send through rusty existing pipelie
 		- rusty team -> open code -> rusty dev 
 	- [x] Need to be able to set context override by model to ensure will fit in GPU ✅ 2026-12-16
 		- [x] Start with Kevin A (Developer) ✅ 2026-12-16
