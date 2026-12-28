@@ -100,7 +100,7 @@ TODO Rusty Next
 - [x] Memory tool ✅ 2026-12-15
 - [ ] Self log inspector
 	- [ ] just log tmp file for now, output and have analyzed after each -- tool call limit reached often, what if it was higher, would work finish?
-- [ ] Tools
+- [x] Tools
 	- [x] LOTS (scheduled, email) ✅ 2026-12-24
 - [ ] Memory Evolved
 	- [ ] STM, LTM, OGM
