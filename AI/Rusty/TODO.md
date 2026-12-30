@@ -26,6 +26,13 @@ dv.taskList(prune(roots), false);
 
 ---
 
+12/29/2026
+- [ ] CLI
+	- [ ] create local storage folder.  ~/.rusty (need for winblows too)
+	- [ ] cli has no memory access read/write currently. When should it if ever?
+		- remembering how to do x like when it learns to build games in a good workflow, it could carry over that knowledge to bootstap dev on the next pc
+	- [ ] output format is horrid (walls of text, etc.)
+
 12/28/2026
 - [ ] Tools
 	- [ ] ticket_preview
