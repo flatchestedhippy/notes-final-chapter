@@ -26,6 +26,11 @@ dv.taskList(prune(roots), false);
 
 ---
 
+12/30/2026
+- Days away from full autonomy including true self improvement
+- [ ] Self monitoring update with rusty_update tool 🔺 
+- [ ] 
+
 12/29/2026
 - [ ] CLI
 	- [ ] create local storage folder.  ~/.rusty (need for winblows too)
@@ -35,9 +40,9 @@ dv.taskList(prune(roots), false);
 
 12/28/2026
 - [ ] Tools
-	- [ ] ticket_preview
+	- [x] ticket_preview ✅ 2026-12-30
 		- creates the proper qa environment. Every feature should be viewable in a sandbox until its merged via merged_ticket
-	- [ ] ticket_merge ()
+	- [x] ticket_merge () ✅ 2026-12-30
 		- all dev team runs are in own git so not to pollute main. Only after qa review the code gets promoted to main
 	- [ ] sandbox_cleanup
 		- cleans up / removes sandboxes that are no longer needed (features declined or moved into main, etc.)
@@ -51,7 +56,6 @@ dv.taskList(prune(roots), false);
 - [ ] Core
 	- [ ] Shinny new vm for Rusty
 	- [ ] Monitoring to include space available for operations
-	- [ ] 
 
 12/27/2026
 - is max always hit and an answer demanded? Compare! 
